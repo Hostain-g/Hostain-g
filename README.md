@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there, I'm Austine Itua 👋
 
-<!--
-**Hostain-g/Hostain-g** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Data Scientist | Business Intelligence Analyst
 
-Here are some ideas to get you started:
+I'm an AI Engineer passionate about building intelligent, data-driven solutions. I specialize in transforming complex datasets into actionable insights and developing AI-powered applications that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 About Me
+
+- 🎓 Studying **AI Development and Application**
+- 🤖 Building at the intersection of **Machine Learning**, **Data Engineering**, and **AI Systems**
+- 📊 Experienced in collecting, manipulating, and mining datasets to meet organizational needs
+- 🏗️ Skilled in recommending system architectures and data storage technologies for analytics
+- 🌍 Based in **Toronto, Canada**
+- 💼 Open to opportunities in AI Engineering, Data Science, and Business Intelligence
+
+---
+
+## 🛠️ Skills & Technologies
+
+**AI & Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Data Engineering & Analytics**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Tools & Platforms**
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📂 Featured Projects
+
+### 🎬 [YouTube Channel Data Mining](https://github.com/Hostain-g/github-portfolio)
+> Social media analytics project using the YouTube Data API v3 to extract, analyze, and visualize video performance data from YouTube channels.
+- **Tech:** Python, YouTube Data API, Pandas, Seaborn, Matplotlib
+- **Skills:** API integration, data mining, data visualization
+
+---
+
+## 📊 What I Do
+
+```text
+🔍 Data Collection & Mining       ████████████████████  Expert
+📐 System Architecture Design     ███████████████░░░░░  Advanced
+🤖 ML Model Development           ███████████████░░░░░  Advanced
+📈 Business Intelligence          ████████████████████  Expert
+🧹 Data Cleaning & Manipulation   ████████████████████  Expert
+☁️  Cloud Data Solutions           ████████████░░░░░░░░  Intermediate
+```
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/austine-itua)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:austineomoneng@gmail.com)
+
+---
+
+*"Data is the new oil — but only if you know how to refine it."*
