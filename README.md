@@ -50,6 +50,12 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 - **Tech:** Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
 - **Skills:** Machine learning, feature engineering, EDA, model evaluation
 
+- ### 🏗️ [Medallion Architecture for Big Data Analysis](paste-the-repo-url-here)
+> Collaborative project implementing a Medallion Architecture (Bronze, Silver, Gold layers) for big data ingestion, transformation, and storage for a finance system.
+- **Tech:** Python, SQL, Apache Spark, Delta Lake
+- **Skills:** Big data engineering, data pipeline design, cloud storage, team collaboration
+- **Role:** Collaborator — contributed to pipeline development and data transformation layers
+
 ---
 
 ## 📊 What I Do
