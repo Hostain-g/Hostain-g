@@ -45,10 +45,10 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 
 ## 📂 Featured Projects
 
-### 🎬 [YouTube Channel Data Mining](https://github.com/Hostain-g/github-portfolio)
-> Social media analytics project using the YouTube Data API v3 to extract, analyze, and visualize video performance data from YouTube channels.
-- **Tech:** Python, YouTube Data API, Pandas, Seaborn, Matplotlib
-- **Skills:** API integration, data mining, data visualization
+### 🛒 [Predicting Online Retail Sales Revenue](https://github.com/Hostain-g/online-retail-sales-prediction)
+> Linear regression model to predict seasonal sales revenue using marketing and customer engagement metrics.
+- **Tech:** Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
+- **Skills:** Machine learning, feature engineering, EDA, model evaluation
 
 ---
 
