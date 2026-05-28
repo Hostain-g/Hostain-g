@@ -68,11 +68,11 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 ## 📊 What I Do
 
 ```text
-🔍 Data Collection & Mining       ████████████████████  Expert
+🔍 Data Collection & Mining       ███████████████░░░░░  Advanced
 📐 System Architecture Design     ███████████████░░░░░  Advanced
 🤖 ML Model Development           ███████████████░░░░░  Advanced
-📈 Business Intelligence          ████████████████████  Expert
-🧹 Data Cleaning & Manipulation   ████████████████████  Expert
+📈 Business Intelligence          ███████████████░░░░░  Advanced
+🧹 Data Cleaning & Manipulation   ███████████████░░░░░  Advanced
 ☁️  Cloud Data Solutions           ████████████░░░░░░░░  Intermediate
 ```
 
