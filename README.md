@@ -49,6 +49,7 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 > Linear regression model to predict seasonal sales revenue using marketing and customer engagement metrics.
 - **Tech:** Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
 - **Skills:** Machine learning, feature engineering, EDA, model evaluation
+- **Role:** Collaborator — contributed to data preprocessing and model building and scoring.
 
 ### 🏗️ [Medallion Architecture for Big Data Analysis](https://github.com/1337-KB/Big-Data-Analysis-Pipeline)
 > Collaborative project implementing a Medallion Architecture (Bronze, Silver, Gold layers) for big data ingestion, transformation, and storage for a finance system.
@@ -60,7 +61,7 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 > A collaborative web application that generates weekly meal plans powered by AI. Built with a team of 3 contributors.
 - **Tech:** Python, AI Engine, Data Ingestion Pipeline, GitHub
 - **Skills:** AI application development, web app development, team collaboration, version control
-- **Role:** Collaborator — contributed to data ingestion, ingredients pipeline, and merged pull request #2
+- **Role:** Collaborator — contributed to data engineering and ingredients pipeline
 
 ---
 
