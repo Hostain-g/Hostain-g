@@ -56,6 +56,12 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 - **Skills:** Big data engineering, data pipeline design, medallion architecture, team collaboration
 - **Role:** Collaborator — contributed to pipeline development and data transformation layers
 
+- ### 🍽️ [AI Meal Planner](https://github.com/FolaCodedd/ai-meal-planner)
+> A collaborative web application that generates weekly meal plans powered by AI. Built with a team of 3 contributors.
+- **Tech:** Python, AI Engine, Data Ingestion Pipeline, GitHub
+- **Skills:** AI application development, web app development, team collaboration, version control
+- **Role:** Collaborator — contributed to data ingestion, ingredients pipeline, and merged pull request #2
+
 ---
 
 ## 📊 What I Do
