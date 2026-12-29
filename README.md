@@ -8,7 +8,7 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 
 ## 🧠 About Me
 
-- 🎓 Studying **AI Development and Application**
+- 🎓 Studied **AI Development and Application**
 - 🤖 Building at the intersection of **Machine Learning**, **Data Engineering**, and **AI Systems**
 - 📊 Experienced in collecting, manipulating, and mining datasets to meet organizational needs
 - 🏗️ Skilled in recommending system architectures and data storage technologies for analytics
