@@ -45,6 +45,24 @@ I'm an AI Engineer passionate about building intelligent, data-driven solutions.
 
 ## 📂 Featured Projects
 
+### 🛡️ [AI Risk Intelligence for Construction Project Meetings](https://leanlogistic-ai-agent.vercel.app/))
+> Agentic AI system that turns construction meeting-minute PDFs into structured risk reports through an 11-node LangGraph pipeline, with a human review step before the final report.
+- **Tech:** LangGraph, RAG, LLMs, API Integration, OCR, Classification, Python, Streamlit
+- **Skills:** Agentic AI, RAG, document intelligence, risk classification, human-in-the-loop design
+- **Role:** Business automation analyst — built with a cross-industry team for an industry partner
+
+### 🏙️ [AI Decision-Support System for Ontario Newcomers](https://6nsgeulkcbwpjweqziucaw.streamlit.app/)
+> AI-driven recommendation system that delivers personalized Ontario city recommendations based on employment and housing affordability.
+- **Tech:** XGBoost, Embeddings, Scikit-learn, SHAP, Adzuna Jobs API, Streamlit, Folium, GitHub & Google Colab
+- **Skills:** Predictive modeling, deep learning, profile encoding, model explainability, API integration
+- **Role:** Machine Learning Engineer
+
+### 📊 [Analyzing Tech Job Market Sentiment with NLP](https://github.com/aniketqxp/tech-job-sentiment)
+> Analyzed Reddit CS job-market discourse using sentiment analysis, topic modeling, and engagement metrics, comparing evolving narratives with real-world tech layoff trends.
+- **Tech:** Hugging Face Transformers, NLTK, langdetect, Scikit-learn, Seaborn, Jupyter Notebook, GitHub
+- **Skills:** NLP, sentiment analysis, topic modeling, temporal trend analysis
+- **Role:** NLP Engineer
+
 ### 🛒 [Predicting Online Retail Sales Revenue](https://github.com/Hostain-g/online-retail-sales-prediction)
 > Linear regression model to predict seasonal sales revenue using marketing and customer engagement metrics.
 - **Tech:** Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
